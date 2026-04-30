@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daftar Menu - Wils Resto</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #0f0f0f;
+            --accent: #d4af37;
+            --bg-card: #1a1a1a;
+            --text: #e0e0e0;
+        }
+
+        body {
+            background-color: var(--primary);
+            color: var(--text);
+            font-family: 'Segoe UI', sans-serif;
+            margin: 0;
+            padding-bottom: 50px;
+        }
+
+        header {
+            padding: 40px 5%;
+            text-align: center;
+            background: linear-gradient(rgba(0,0,0,0.8), rgba(0,0,0,0.8)), 
+                        url('https://lh3.googleusercontent.com/p/AF1QipN38Xf1UaT2Gj-z2QO9v_j7F9pXp6Wz6p_H0p7I=s1360');
+            background-size: cover;
+            border-bottom: 2px solid var(--accent);
+        }
+
+        .back-btn {
+            display: inline-block;
+            color: var(--accent);
+            text-decoration: none;
+            margin-bottom: 20px;
+            font-size: 0.9rem;
+        }
+
+        .menu-wrapper {
+            max-width: 800px;
+            margin: 30px auto;
+            padding: 0 20px;
+        }
+
+        .category-title {
+            color: var(--accent);
+            border-bottom: 1px solid #333;
+            padding-bottom: 10px;
+            margin-top: 40px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        .menu-list {
+            list-style: none;
+            padding: 0;
+        }
+
+        .menu-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            padding: 12px 0;
+            border-bottom: 1px dashed #2c2c2c;
+        }
+
+        .item-name {
+            font-weight: 500;
+            flex: 1;
+        }
+
+        .item-price {
+            font-family: 'Courier New', monospace;
+            color: var(--accent);
+            font-weight: bold;
+        }
+
+        .item-dots {
+            flex: 1;
+            border-bottom: 1px dotted #444;
+            margin: 0 10px;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 50px;
+            color: #666;
+            font-size: 0.8rem;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <a href="index.html" class="back-btn"><i class="fas fa-arrow-left"></i> KEMBALI KE BERANDA</a>
+        <h1 style="color: white; margin: 0;">OUR MENU</h1>
+        <p style="color: var(--accent);">Wils Resto - Authentic & Modern Taste</p>
+    </header>
+
+    <div class="menu-wrapper">
+        <!-- MAKANAN UTAMA -->
+        <h2 class="category-title">Main Course</h2>
+        <div class="menu-list">
+            <div class="menu-item"><span class="item-name">Nasi Goreng Spesial Wils</span><div class="item-dots"></div><span class="item-price">38.000</span></div>
+            <div class="menu-item"><span class="item-name">Ayam Bakar Taliwang</span><div class="item-dots"></div><span class="item-price">42.000</span></div>
+            <div class="menu-item"><span class="item-name">Beef Steak (Import)</span><div class="item-dots"></div><span class="item-price">125.000</span></div>
+            <div class="menu-item"><span class="item-name">Dory Salted Egg</span><div class="item-dots"></div><span class="item-price">45.000</span></div>
+            <div class="menu-item"><span class="item-name">Spaghetti Carbonara</span><div class="item-dots"></div><span class="item-price">40.000</span></div>
+        </div>
+
+        <!-- COFFEE & NON-COFFEE -->
+        <h2 class="category-title">Beverages</h2>
+        <div class="menu-list">
+            <div class="menu-item"><span class="item-name">Es Kopi Susu Wils</span><div class="item-dots"></div><span class="item-price">25.000</span></div>
+            <div class="menu-item"><span class="item-name">V60 Manual Brew</span><div class="item-dots"></div><span class="item-price">28.000</span></div>
+            <div class="menu-item"><span class="item-name">Matcha Latte</span><div class="item-dots"></div><span class="item-price">30.000</span></div>
+            <div class="item-item" style="display: flex; justify-content: space-between; padding: 12px 0; border-bottom: 1px dashed #2c2c2c;"><span class="item-name">Signature Mocktail</span><div class="item-dots"></div><span class="item-price">32.000</span></div>
+        </div>
+
+        <!-- CAMILAN -->
+        <h2 class="category-title">Snacks</h2>
+        <div class="menu-list">
+            <div class="menu-item"><span class="item-name">Wils Platter (Mix)</span><div class="item-dots"></div><span class="item-price">35.000</span></div>
+            <div class="menu-item"><span class="item-name">French Fries</span><div class="item-dots"></div><span class="item-price">20.000</span></div>
+            <div class="menu-item"><span class="item-name">Cireng Crispy</span><div class="item-dots"></div><span class="item-price">18.000</span></div>
+        </div>
+    </div>
+
+    <footer>
+        &copy; 2026 Wils Resto Padang. Harga dapat berubah sewaktu-waktu.
+    </footer>
+
+</body>
+</html>

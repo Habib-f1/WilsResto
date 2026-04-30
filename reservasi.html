@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Konfirmasi Reservasi | Wils Resto</title>
+    <style>
+        body {
+            background-color: #1a1a1a;
+            color: white;
+            font-family: 'Segoe UI', sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            text-align: center;
+        }
+        .confirmation-card {
+            background: #252525;
+            padding: 40px;
+            border-radius: 15px;
+            border: 1px solid #d4af37;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+            max-width: 400px;
+            width: 90%;
+        }
+        .loader {
+            border: 4px solid #333;
+            border-top: 4px solid #d4af37;
+            border-radius: 50%;
+            width: 40px;
+            height: 40px;
+            animation: spin 1s linear infinite;
+            margin: 20px auto;
+        }
+        @keyframes spin { 0% { transform: rotate(0deg); } 100% { transform: rotate(360deg); } }
+        h2 { color: #d4af37; }
+        p { color: #ccc; font-size: 0.9rem; }
+    </style>
+</head>
+<body>
+
+    <div class="confirmation-card">
+        <div class="loader"></div>
+        <h2>Menyiapkan Reservasi...</h2>
+        <p>Mohon tunggu, kami sedang mengalihkan Anda ke WhatsApp Wils Resto untuk konfirmasi akhir.</p>
+        <div id="summary" style="margin-top: 20px; font-size: 0.8rem; color: #888;"></div>
+    </div>
+
+    <script>
+        // Fungsi untuk mengambil data dari URL
+        const urlParams = new URLSearchParams(window.location.search);
+        const nama = urlParams.get('nama');
+        const tanggal = urlParams.get('tanggal');
+        const jumlah = urlParams.get('jumlah');
+        const waUser = urlParams.get('whatsapp');
+
+        // Nomor WA Wils Resto (Ganti nomor ini sesuai nomor asli di Google Maps)
+        const nomorWA_Resto = "6281234567890"; 
+
+        // Format pesan
+        const pesan = `Halo Wils Resto, saya ingin konfirmasi reservasi:%0A%0A` +
+                      `*Nama:* ${nama}%0A` +
+                      `*Tanggal:* ${tanggal}%0A` +
+                      `*Kapasitas:* ${jumlah}%0A` +
+                      `*No. Kontak:* ${waUser}%0A%0A` +
+                      `Apakah masih tersedia meja untuk waktu tersebut?`;
+
+        // Alihkan ke WhatsApp setelah 3 detik agar user sempat membaca
+        setTimeout(() => {
+            window.location.href = `https://wa.me/${nomorWA_Resto}?text=${pesan}`;
+        }, 3000);
+    </script>
+</body>
+</html>
